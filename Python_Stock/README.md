@@ -8,6 +8,10 @@ Stock analysis is a method for investors use (short or long term) and traders to
 
 Trading strategies is a method for investors and traders to develop a strategies that works for them to gain profits. On the other hand, traders need to find the right method or strategies that works for them. :bar_chart:  
 
+## Trading Strategy Notebooks
+
+- [Micro WTI Crude Oil Futures Trading Strategy](Micro_WTI_Crude_Trading_Strategy.ipynb)
+
 ## Author  
 ### * Tin Hang  
 
