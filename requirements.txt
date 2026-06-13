@@ -1,0 +1,14 @@
+# Python dependencies for running the Jupyter notebooks in Python_Stock/.
+# These notebooks were originally written for older library versions but run
+# fine with current releases. Install with: pip install --user -r requirements.txt
+jupyterlab
+notebook
+pandas
+numpy
+matplotlib
+scipy
+statsmodels
+scikit-learn
+seaborn
+yfinance
+pandas_datareader
